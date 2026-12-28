@@ -1,16 +1,23 @@
-## Hi there 👋
+# Netanias Otniel Santos Silva
 
-<!--
-**NetaniasOtniel/NetaniasOtniel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com tecnologia há mais de 15 anos e, desde 2019, junto isso com marketing digital na NOSSX Digital.
 
-Here are some ideas to get you started:
+Meus repositórios são privados porque têm código de clientes. Abaixo está o que eu construo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sistemas que desenvolvi
+
+- **CRM próprio**, com o atendimento por WhatsApp dentro dele. Next.js, TypeScript e PostgreSQL.
+- **Assistente de WhatsApp com inteligência artificial**, que faz a triagem de quem chama.
+- **Rastreamento de conversões no servidor**: GTM Server, GA4 e API de Conversões da Meta.
+- **Sistema de campanhas** em Python, que cria e acompanha anúncios pelas APIs do Meta Ads e do Google Ads.
+- **Portal do cliente e sites** em Next.js e Astro, publicados na Vercel e na Cloudflare.
+- **Intranet do Hospital Estadual de Jataí**, feita do zero em PHP, usada por cerca de 560 colaboradores em 18 setores.
+
+## Tecnologias
+
+TypeScript, Next.js, Astro, Python, PHP, PostgreSQL, Vercel, Cloudflare Workers e Linux.
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/netaniasotniel](https://www.linkedin.com/in/netaniasotniel)
+- Site: [nossx.com.br](https://nossx.com.br)
